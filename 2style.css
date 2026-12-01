@@ -1,32 +1,25 @@
-
 body {
-    font-family: 'Arial', sans-serif;
-    background-color: #f4f0fa;
+    font-family: Arial, sans-serif;
+    background-color: #e6f2ff;
     margin: 0;
-    color: #302642;
 }
 
-
 nav {
-    background-color: #241638;
-    padding: 18px;
+    background-color: navy;
+    padding: 15px;
     text-align: center;
 }
 
 nav a {
-    color: #f4eaff;
+    color: white;
     text-decoration: none;
     margin: 20px;
     font-size: 18px;
-    font-weight: bold;
-    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #ffb6d9;
+    color: yellow;
 }
-
-/* Profile photo */
 .profile {
     width: 150px;
     height: 150px;
@@ -34,95 +27,70 @@ nav a:hover {
     object-fit: cover;
     display: block;
     margin: 20px auto;
-    border: 4px solid #a678d1;
-    box-shadow: 0 5px 15px rgba(75, 40, 100, 0.25);
+    border: 3px solid navy;
 }
-
-/* Main content container */
 .container {
     width: 70%;
-    background-color: #ffffff;
+    background-color: white;
     margin: 30px auto;
     padding: 25px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(65, 40, 90, 0.12);
-}
-
-/* Main heading section */
-.mainclass {
-    background: linear-gradient(135deg, #6c3c91, #a678d1);
-    color: white;
-    padding: 25px;
-    border-bottom: 5px solid #ffb6d9;
-    text-align: center;
     border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+.mainclass{
+    background-color: rgb(75, 185, 202);
+    color:black;
+    padding:20px;
+    border-bottom:5px solid #61da9c;
+    text-align:center;
 }
 
-.mainclass h1 {
-    color: white;
-}
-
-/* Headings */
 h1 {
     text-align: center;
-    color: #4b2864;
+    color: navy;
 }
 
 h2 {
-    color: #70439a;
+    color: darkblue;
 }
 
 h3 {
-    color: #8b5bb5;
-    border-bottom: 2px solid #e7d9f2;
-    padding-bottom: 7px;
+    color: blue;
+    border-bottom: 1px solid lightgray;
+    padding-bottom: 5px;
 }
-
 
 p {
-    line-height: 1.7;
+    line-height: 1.5;
 }
-
 
 table {
     width: 100%;
     border-collapse: collapse;
-    overflow: hidden;
 }
 
 th, td {
-    border: 1px solid #dfd2eb;
-    padding: 12px;
+    border: 1px solid black;
+    padding: 10px;
     text-align: left;
 }
 
 th {
-    background-color: #70439a;
-    color: white;
-}
-
-td {
-    background-color: #faf7fd;
+    background-color: lightblue;
 }
 
 button {
-    background-color: #70439a;
+    background-color: navy;
     color: white;
-    padding: 12px 24px;
+    padding: 10px 20px;
     border: none;
-    border-radius: 7px;
+    border-radius: 5px;
     cursor: pointer;
-    font-size: 15px;
-    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #4b2864;
-    transform: translateY(-2px);
+    background-color: blue;
 }
-
-hr {
-    border: none;
-    height: 2px;
-    background-color: #d8c2e8;
-}
+hr{
+    border: 1px solid rgb(7, 9, 8);
+}       
