@@ -50,7 +50,7 @@ nav a:hover {
 
 /* Main heading section */
 .mainclass {
-    background:Black;
+    background:linear-gradient(135deg, #6c3c91);
     color: white;
     padding: 25px;
     border-bottom: 5px solid #ffb6d9;
@@ -69,7 +69,7 @@ h1 {
 }
 
 h2 {
-    color: White;
+    color: #e7d4f9;
 }
 
 h3 {
